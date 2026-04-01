@@ -11,6 +11,7 @@
 Esse texto tem um exemplo de **negrito** e esse é um exemplo de *itálico*
 
 > Essa é uma citação
+> De duas linhas
 
 ## Outro exemplo
 - [Link](https://meusite.com)
